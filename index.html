@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Sips | Luxury Zobo Boutique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background: #000; color: #fff; }
+        .royal-gradient { background: linear-gradient(135deg, #FFD700 0%, #B8860B 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="overflow-hidden">
+    <section class="relative h-screen w-full flex items-center justify-center">
+        <video class="absolute z-0 min-w-full min-h-full object-cover opacity-50" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+            <source src="assets/hero-bg.mp4" type="video/mp4">
+        </video>
+
+        <div class="relative z-10 text-center px-6">
+            <h1 class="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-4">
+                Royal <span class="royal-gradient">Sips</span>
+            </h1>
+            <p class="text-sm md:text-base font-bold tracking-[0.4em] uppercase mb-12 text-gray-400">Premium Hibiscus Craft • Lagos</p>
+            
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+                <a href="shop.html" class="bg-white text-black px-12 py-5 rounded-full font-black uppercase tracking-widest hover:scale-105 transition-transform">
+                    Enter Boutique
+                </a>
+                <div id="batch-indicator" class="text-[10px] font-black uppercase tracking-widest py-2 px-4 border border-white/20 rounded-full">
+                    Syncing Batch...
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>

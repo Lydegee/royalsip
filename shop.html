@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Sips | Selection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background: #fafafa; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="h-screen overflow-hidden">
+    <div class="flex h-full flex-col lg:flex-row">
+        
+        <section class="w-full lg:w-[60%] h-full overflow-y-auto p-8 md:p-16 no-scrollbar">
+            <header class="mb-12 flex justify-between items-center">
+                <h2 class="text-3xl font-black uppercase italic tracking-tighter">Boutique</h2>
+                <a href="index.html" class="text-gray-400 font-bold text-xs uppercase hover:text-black">Exit</a>
+            </header>
+            <div id="product-grid" class="space-y-6">
+                </div>
+        </section>
+
+        <section class="w-full lg:w-[40%] bg-white border-l h-full p-8 md:p-12 flex flex-col shadow-2xl">
+            <div class="flex-1 overflow-y-auto no-scrollbar">
+                <h3 class="text-sm font-black uppercase tracking-widest text-gray-400 mb-8">Your Selection</h3>
+                <div id="cart-items" class="space-y-6 mb-8">
+                    </div>
+                
+                <div class="space-y-4 pt-8 border-t">
+                    <input type="text" id="cust-name" placeholder="Full Name" class="w-full p-4 bg-gray-50 rounded-2xl font-bold outline-none focus:ring-2 ring-yellow-500">
+                    <select id="cust-zone" onchange="RoyalSips.updateUI()" class="w-full p-4 bg-gray-50 rounded-2xl font-bold outline-none">
+                        <option value="">Select Delivery Area</option>
+                        <option value="Ajah / Sangotedo">Ajah / Sangotedo (+₦1,500)</option>
+                        <option value="Lekki / VI / Ikoyi">Lekki / VI / Ikoyi (+₦2,500)</option>
+                        <option value="Mainland">Mainland (+₦4,000)</option>
+                    </select>
+                    <textarea id="cust-addr" placeholder="Specific Delivery Address" class="w-full p-4 bg-gray-50 rounded-2xl font-bold outline-none h-24"></textarea>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t flex justify-between items-end">
+                <div>
+                    <span class="text-[10px] font-black uppercase text-gray-400 tracking-widest">Total Amount</span>
+                    <h3 id="grand-total" class="text-4xl font-black italic">₦0</h3>
+                </div>
+                <button onclick="RoyalSips.dispatch()" class="bg-black text-white px-10 py-5 rounded-2xl font-black uppercase tracking-widest shadow-xl hover:scale-105 active:scale-95 transition-all">
+                    Dispatch
+                </button>
+            </div>
+        </section>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
